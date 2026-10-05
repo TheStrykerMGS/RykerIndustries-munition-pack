@@ -1,5 +1,5 @@
 # RykerIndustries-munition-pack
-Nuclear Option munition pack by Stryker
+Nuclear Option munition pack by Stryker, Textures for SGB and ALCM by javiairplane
 
 Hi
 
